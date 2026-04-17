@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Knowledge Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔥 Hero Section -->
+<section class="hero">
+  <h1>Knowledge Hub</h1>
+  <p>Explore News, AI, Blogs & Tutorials in one place</p>
+</section>
+
+<!-- 🔍 Navigation -->
+<nav>
+  <button onclick="filterPosts('All')">All</button>
+  <button onclick="filterPosts('News')">News</button>
+  <button onclick="filterPosts('Blogs')">Blogs</button>
+  <button onclick="filterPosts('AI')">AI</button>
+  <button onclick="filterPosts('Tutorials')">Tutorials</button>
+
+  <input 
+    type="text" 
+    id="search" 
+    placeholder="Search posts..." 
+    onkeyup="searchPosts()"
+  >
+
+  <button onclick="toggleDarkMode()">🌙</button>
+</nav>
+
+<!-- 📦 Posts -->
+<div id="posts"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
